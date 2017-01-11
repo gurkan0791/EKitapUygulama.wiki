@@ -2,6 +2,12 @@
 
 ## App Screenshoots 
 
+Data Model
+
+***
+
+![esatisdata](https://github.com/gurkan0791/EKitapUygulama/blob/master/web/resimler/esatisdatamodel.jpg)
+
  Main Page
 
 ***
